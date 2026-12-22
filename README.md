@@ -8,6 +8,13 @@
 - **Structured output**: every tool returns pure JSON in `content[0].text` plus matching `structuredContent`; errors return `isError: true` with `[INVALID_PARAM] ...`.
 - **Annotations**: all tools declare `readOnlyHint: true`, `destructiveHint: false`, `openWorldHint: false`; only `generate_password` sets `idempotentHint: false`.
 
+## Distribution
+
+- npm: https://www.npmjs.com/package/free-api-local-tools-mcp (`npx -y free-api-local-tools-mcp`)
+- GitHub: https://github.com/aiconvg/free-api-local-tools-mcp
+- Official MCP Registry: `io.github.aiconvg/free-api-local-tools`
+- ModelScope Skill: https://www.modelscope.cn/skills/aihuimt/free-api-local-tools
+
 ## Quick start (stdio, recommended)
 
 ```bash
