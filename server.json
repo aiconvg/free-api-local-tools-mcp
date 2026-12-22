@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aiconvg/free-api-local-tools",
+  "description": "22 offline local MCP tools for text, data formats, codecs, QR, JWT, Cron, calculators, passwords, image-to-PDF and EXIF. No token, no quota, no external requests.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "free-api-local-tools-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

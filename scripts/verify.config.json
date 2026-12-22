@@ -1,0 +1,12 @@
+{
+  "form": "verify 配置 —— 静态检查 → 单测 → stdio/HTTP MCP 与 Skill 脚本冒烟（全部离线，无真实上游）",
+  "syntax": { "dirs": ["src", "test", "skill"], "exts": [".js", ".mjs", ".cjs"] },
+  "verify": [
+    { "name": "local-tools-unit", "cmd": "node test/localTools.test.js" },
+    { "name": "smoke:stdio", "cmd": "node test/smoke.stdio.js" },
+    { "name": "smoke:http", "cmd": "node test/smoke.http.js" },
+    { "name": "smoke:skill", "cmd": "node test/smoke.skill.js" }
+  ],
+  "live": [],
+  "knownFailures": []
+}
