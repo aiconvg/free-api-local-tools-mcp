@@ -14,6 +14,11 @@
 - GitHub: https://github.com/aiconvg/free-api-local-tools-mcp
 - Official MCP Registry: `io.github.aiconvg/free-api-local-tools`
 - ModelScope Skill: https://www.modelscope.cn/skills/aihuimt/free-api-local-tools
+- Glama: https://glama.ai/mcp/servers/aiconvg/free-api-local-tools-mcp
+
+## Glama listing
+
+Browse the 22 tools, check the quality score, and try the server online with MCP Inspector on [Glama](https://glama.ai/mcp/servers/aiconvg/free-api-local-tools-mcp).
 
 ## Quick start (stdio, recommended)
 
