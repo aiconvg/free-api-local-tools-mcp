@@ -1,5 +1,7 @@
 # free-api-local-tools-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aiconvg-free-api-local-tools-mcp-89a7fea2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aiconvg-free-api-local-tools-mcp-89a7fea2)
+
 22 **offline local tools** from [free-api.aiconvg.xin](https://www.free-api.aiconvg.xin) packaged as standard MCP tools: text analysis/cleaning/diff, JSON/YAML/TOML/CSV/XML conversion, Base64/URL codecs, timestamps, regex, hashing, QR generate/decode, JWT decode/verify, Cron parsing, calculators, password generation/strength, images-to-PDF, and EXIF reading.
 
 - **Fully local**: no API token, no quota, no external requests, no disk writes.

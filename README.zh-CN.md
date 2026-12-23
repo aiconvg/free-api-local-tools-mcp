@@ -1,5 +1,7 @@
 # free-api-local-tools-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aiconvg-free-api-local-tools-mcp-89a7fea2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aiconvg-free-api-local-tools-mcp-89a7fea2)
+
 02 前端工具页里**可纯本地完成**的工具的 MCP 封装：22 个独立工具、stdio + Streamable HTTP 双入口、零令牌、零额度、零外呼。
 独立于现有 `../mcp_server/`（TTS/ASR/OCR 等 13 个托管工具），不触碰 02 生产 gate、nginx 和计费链路。
 
